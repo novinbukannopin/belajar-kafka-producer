@@ -1,0 +1,13 @@
+### POST request to create a new music event
+POST http://localhost:8081/v1/music-event
+Content-Type: application/json
+
+{
+    "musicEventId": 4,
+    "musicEventType": "CREATE",
+    "music": {
+        "musicId": 4,
+        "musicName": "Angin",
+        "musicAuthor": "Rhoma Irama"
+    }
+}

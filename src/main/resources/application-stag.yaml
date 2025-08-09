@@ -1,0 +1,8 @@
+server:
+  port: 8092
+spring:
+  application:
+    name: music-event-producer
+  config:
+    activate:
+      on-profile: stag
